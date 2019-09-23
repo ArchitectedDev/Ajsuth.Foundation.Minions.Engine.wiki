@@ -6,10 +6,6 @@
 - [Known Issues](#known-issues)
 - [Disclaimer](#disclaminer)
 
-## Supported Sitecore Experience Commerce Versions
-- XC 9.2
-- XC 9.1 (Go here for XC 9.1 documentation)
-
 ## Features
 
 - [Running Minions API](#running-minions-api)
