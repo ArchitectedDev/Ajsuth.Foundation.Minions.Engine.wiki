@@ -1,4 +1,4 @@
-- [Supported Sitecore Experience Commerce Versions](#supported-sitecore-experience-commerce-versions)
+# Table of Contents
 - [Features](#features)
 - [Installation Instructions (API Only)](#installation-instructions-api-only)
 - [Installation Instructions (Extended Run Time Properties)](#installation-instructions-extended-run-time-properties)
