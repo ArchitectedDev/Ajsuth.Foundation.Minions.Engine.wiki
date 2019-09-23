@@ -17,11 +17,11 @@
 
 ### Running Minions API
 The ``/commerceops/RunningMinions()`` returns a list of minion policies for minions that are currently running.
-![Running Minions API](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/4.0/master/images/running-minions-api.png)
+![Running Minions API](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/3.0/master/images/running-minions-api.png)
 
 ### Environment Minions API
 The ``/commerceops/EnvironmentMinions()`` returns a list of minion policies for the environment.
-![Running Minions API](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/4.0/master/images/environment-minions-api.png)
+![Running Minions API](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/3.0/master/images/environment-minions-api.png)
 
 ### Extended Minion Run Time Properties
 The ``MinionRunModel`` captures additional data for the last minion execution for display in the Running Minions and Minons Dashboard entity views.
@@ -34,18 +34,18 @@ When a minion is blocked due to another minion utilising the same commerce entit
 
 ### Minions Dashboard
 Provides an overview of minions. Last run time details will render for custom minions. See [Updating Minions to obtain run time data](#updating-minions-to-obtain-run-time-data).
-![Minions Dashboard](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/4.0/master/images/minions-dashboard.png)
+![Minions Dashboard](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/3.0/master/images/minions-dashboard.png)
 
 ### Running Minions Entity View
 Renders currently running minions in BizFx.
-![Running Minions](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/4.0/master/images/running-minions.png)
+![Running Minions](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/3.0/master/images/running-minions.png)
 
 ### Minion Actions
 Added minion actions
 
 **Note:** Add/Edit/Remove minions are not fully tested and not intended for production as it is recommended that policies be managed and bootstrapped from the policy configuration files for policy back ups and version control.
 
-![Minion Dashboard Actions](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/4.0/master/images/minion-dashboard-actions.png)
+![Minion Dashboard Actions](https://raw.githubusercontent.com/ajsuth/Ajsuth.Foundation.Minions.Engine/release/3.0/master/images/minion-dashboard-actions.png)
 
 ## Installation Instructions (API Only)
 
